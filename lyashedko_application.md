@@ -1,6 +1,7 @@
 # Заявка на ИТ-проект «Фитнес-приложение»
 
-Степан · [Профиль на GitHub](https://github.com/Stepan-SkibiDiddy)  
+**Ляшедько Степан** · Группа **10И7**  
+Telegram — [@stepanskibididdy](https://t.me/stepanskibididdy) · [Профиль на GitHub](https://github.com/Stepan-SkibiDiddy)  
 Индивидуальная выпускная работа · Лицей НИУ ВШЭ · 2026/27 учебный год
 
 ## Название проекта
